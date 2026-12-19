@@ -5,9 +5,6 @@ It queries the public [TVmaze API](https://www.tvmaze.com/api) for TV shows, ren
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](#)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#)
-[![TVmaze API](https://img.shields.io/badge/API-TVmaze-3B7DDD?style=flat-square)](#-api-reference)
-[![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen?style=flat-square)](#)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](#-license)
 
 ---
 
